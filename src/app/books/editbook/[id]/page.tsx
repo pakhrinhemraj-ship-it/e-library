@@ -169,7 +169,7 @@ export default function EditBookPage() {
         <h1 className="text-2xl sm:text-3xl font-bold mb-2">Edit Book</h1>
 
         <form onSubmit={handleSubmit} 
-        className="bg-white p-6 rounded-lg shadow space-y-4 max-w-lg">
+        className="bg-white p-6 rounded-lg shadow space-y-4 mx-auto">
           <div className="flex flex-col items-center">
             <label htmlFor="upload-cover" className="cursor-pointer">
               <img
@@ -187,31 +187,39 @@ export default function EditBookPage() {
             />
             <p className="text-sm text-gray-500 mt-2">Click image to upload new cover (optional)</p>
           </div>
+          <div className="flex gap-4 flex-col md:flex-row">
+         <div className="w-full">
+          <label htmlFor="">Book Title</label>
           <input
             name="title"
             placeholder="Book Title"
             value={form.title}
             onChange={handleChange}
-            className="w-full border p-2.5 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full border p-2.5 rounded-md border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
             required
           />
-
+          </div>
+          <div className="w-full">
+         <label htmlFor="">Author Name</label>
           <input
             name="author"
             placeholder="Author Name"
             value={form.author}
             onChange={handleChange}
-            className="w-full border p-2.5 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full border p-2.5 rounded-md border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
             required
           />
+          </div>
 
+          </div>
+       <label htmlFor="">Description</label>
           <textarea
             name="description"
             placeholder="Book Description"
             value={form.description}
             onChange={handleChange}
             rows={4}
-            className="w-full border p-2.5 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full border border-gray-300 p-2.5 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
             required
           />
 

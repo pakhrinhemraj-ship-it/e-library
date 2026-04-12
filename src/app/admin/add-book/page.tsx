@@ -147,7 +147,7 @@ export default function AddBookPage() {
 
         <form
           onSubmit={handleSubmit}
-          className="bg-white p-6 rounded-lg shadow space-y-4 max-w-lg" >
+          className="bg-white p-6 rounded-lg shadow space-y-4 mx-auto" >
 
       <div className="flex flex-col items-center">
         <label
@@ -181,26 +181,33 @@ export default function AddBookPage() {
           Click button to upload cover
         </p>
       </div>
-
+       <div className="flex gap-4 flex-col md:flex-row">
+         <div className="w-full">
           <label>Title:</label>
           <input
             name="title"
             placeholder="Book Title"
             value={form.title}
             onChange={handleChange}
-            className="w-full border p-2.5 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full h-11 border border-gray-300 px-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
             required
           />
-
+        </div>
+        
+          <div className="w-full">
           <label>Author Name:</label>
           <input
             name="author"
             placeholder="Author Name"
             value={form.author}
             onChange={handleChange}
-            className="w-full border p-2.5 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full h-11 border border-gray-300 px-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
             required
           />
+          </div>
+
+       </div>
+
 
           <textarea
             name="description"
@@ -208,7 +215,7 @@ export default function AddBookPage() {
             value={form.description}
             onChange={handleChange}
             rows={4}
-            className="w-full border p-2.5 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full border p-2.5 rounded-md border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
             required
           />
 

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { BookOpen, Home, Info, User, PlusCircle, Grid, LogOut } from "lucide-react";
+import { BookOpen, Home, Info, User, PlusCircle, Grid, LogOut, Library, BookCheck, BarChart3 } from "lucide-react";
 import { useEffect, useState } from "react";
 
 export default function Sidebar() {
@@ -25,6 +25,9 @@ export default function Sidebar() {
   const navLinks = [
     { name: "Dashboard", href: "/admin/dashboard", icon: <Grid className="w-5 h-5" /> },
     { name: "Books", href: "/books", icon: <BookOpen className="w-5 h-5" /> },
+    { name: "Borrow Books", href: "/borrowbooks", icon: <Library className="w-5 h-5" /> },
+    { name: "Return Books", href: "/returnbooks", icon: <BookCheck className="w-5 h-5" /> },
+    { name: "Report", href: "/report", icon: <BarChart3 className="w-5 h-5" /> },
     { name: "Students", href: "/students", icon: <User className="w-5 h-5" /> },
   ];
 

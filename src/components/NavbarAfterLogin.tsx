@@ -8,6 +8,11 @@ import {
   X,
   BookOpen,
   Search,
+  Grid,
+  BookCheck,
+  Library,
+  User,
+  BarChart3,
 } from "lucide-react";
 import Sidebar from "./Sidebar";
 
@@ -18,10 +23,13 @@ export default function NavbarAfterLogin() {
   const [user, setUser] = useState<any>(null);
   const router = useRouter();
 
-  const navLinks = [
-    { name: "Dashboard", href: "/admin/dashboard" },
-    { name: "Books", href: "/books" },
-    { name: "Students", href: "/students" },
+   const navLinks = [
+    { name: "Dashboard", href: "/admin/dashboard", icon: <Grid className="w-5 h-5" /> },
+    { name: "Books", href: "/books", icon: <BookOpen className="w-5 h-5" /> },
+    { name: "Borrow Books", href: "/borrowbooks", icon: <Library className="w-5 h-5" /> },
+    { name: "Return Books", href: "/returnbooks", icon: <BookCheck className="w-5 h-5" /> },
+    { name: "Report", href: "/report", icon: <BarChart3 className="w-5 h-5" /> },
+    { name: "Students", href: "/students", icon: <User className="w-5 h-5" /> },
   ];
 
   // Load user
